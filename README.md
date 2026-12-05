@@ -2,8 +2,10 @@
 This repository contains my programming assignments and practical exercises completed during my Diploma in Information Technology.
 
 ## Language included:
-* Java(Object-Oriented Programming)
-* C++
+* Java(Object-Oriented Programming): An object-oriented programming language designed to organize software around objects—bundles of data (fields/attributes) and behavior (methods). Core pillars in Java includes Encapsulation, Inheritance, Polymorphism, and Abstraction.
+
+* C++: A high-performance, general-purpose programming language designed to give developers direct control over hardware and system memory while still supporting modern, high-level software design.
+
 
 ## Objectives
 * To store and organise coding assignments in a centralised repository.
