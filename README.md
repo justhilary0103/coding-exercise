@@ -1,4 +1,4 @@
-# Coding Exercises
+# Coding Exercise
 
 ## Overview
 
